@@ -46,7 +46,7 @@ The patched files in this repo are made for this exact version. Newer packages (
 ## Known limitations
 
 - On the 7490 the Dell touchpad settings utility may treat the touchpad as a generic one, so not all settings may be available.
-- **Status: not yet confirmed on real hardware. Update this line after testing.**
+- **Status: tested on my real hardware. If you see any problems - welcome to Issues.**
 
 ## Security note
 
